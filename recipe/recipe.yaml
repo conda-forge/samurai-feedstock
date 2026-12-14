@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: samurai
-  version: "0.35.0"
+  version: "0.36.0"
   _fmt: ${{ fmt }}
 
 package:
@@ -12,7 +12,7 @@ package:
 source:
   # curl -L "https://github.com/hpc-maths/samurai/archive/v0.32.0.tar.gz" -o /tmp/samurai-0.32.0.tar.gz && shasum -a 256 /tmp/samurai-0.32.0.tar.gz
   url: https://github.com/hpc-maths/samurai/archive/v${{ version }}.tar.gz
-  sha256: 8be9b0581961439b7d1ec5aeff30618203c81284ee8bc532b7a07b0b736b2d0c
+  sha256: 7115f7b7f7d3bbbcb4d2ee07b1f122a9a0be49a2992457696632b0b63e92d838
 
 build:
   number: 0
